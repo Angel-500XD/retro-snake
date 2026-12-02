@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retro Snake: Snake de arcade para Android y Windows</title>
+  <meta name="description" content="Snake con battle royale, historia, jefes y editor de niveles. Gratis, sin cuentas ni anuncios, para Android y Windows.">
+  <!-- "usuario/repositorio" de GitHub: de ahí salen las descargas. -->
+  <meta name="repo" content="Angel-500XD/retro-snake">
+  <meta name="theme-color" content="#06090C">
+  <link rel="icon" href="img/icono.png">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="container nav">
+    <a class="marca" href="#">
+      <img src="img/icono.png" alt="" width="40" height="40">
+      Retro Snake
+    </a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#descargar">Descargar</a></li>
+        <li><a data-repo-link href="https://github.com">Versiones</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container hero" id="descargar">
+      <div>
+        <h1>Snake de arcade, sin cuentas ni anuncios.</h1>
+        <p>Gratis en Android y Windows, solo o con amigos.</p>
+        <div class="acciones">
+          <a class="boton lleno" data-file="apk" href="https://github.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 18h10V9H7v9Zm-2.5-9A1.5 1.5 0 0 1 6 10.5v5a1.5 1.5 0 1 1-3 0v-5A1.5 1.5 0 0 1 4.5 9Zm15 0a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 1 1-3 0v-5A1.5 1.5 0 0 1 19.5 9ZM8 19h3v2.5a1.5 1.5 0 1 1-3 0V19Zm5 0h3v2.5a1.5 1.5 0 1 1-3 0V19ZM15.9 3.3l1.2-1.6-.8-.6-1.3 1.7A6.6 6.6 0 0 0 12 2.2c-1.1 0-2.1.2-3 .6L7.7 1.1l-.8.6 1.2 1.6A5.4 5.4 0 0 0 7 8h10a5.4 5.4 0 0 0-1.1-4.7ZM10 6a.8.8 0 1 1 0-1.6A.8.8 0 0 1 10 6Zm4 0a.8.8 0 1 1 0-1.6A.8.8 0 0 1 14 6Z"/></svg>
+            Para Android
+          </a>
+          <a class="boton borde" data-file="exe" href="https://github.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M3 5.5 10 4.5v7H3v-6Zm0 13 7 1v-7H3v6Zm8 1.1 10 1.4V12.5H11v7.1ZM11 4.4V11.5h10V3L11 4.4Z"/></svg>
+            Para Windows
+          </a>
+        </div>
+        <p class="version" data-version>La versión más nueva está en GitHub.</p>
+      </div>
+      <figure class="pantalla">
+        <img src="img/menu.jpg" alt="Menú principal de Retro Snake con la serpiente Kukulkán" width="1280" height="720">
+      </figure>
+    </div>
+
+    <section aria-labelledby="t-jugar">
+      <div class="container">
+        <h2 id="t-jugar">Muchas formas de jugar</h2>
+        <div class="galeria">
+          <figure>
+            <img src="img/royale.jpg" alt="Battle royale con diez serpientes en un mapa grande" width="1280" height="720" loading="lazy">
+            <figcaption><strong>Battle royale</strong> Hasta diez en un mapa enorme.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/jefe.jpg" alt="Pelea contra el jefe Kukulkán en la selva" width="1280" height="720" loading="lazy">
+            <figcaption><strong>Historia con jefes</strong> Siete mundos y siete guardianes.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/equipos.jpg" alt="Partida de banderas entre dos equipos" width="1280" height="720" loading="lazy">
+            <figcaption><strong>Por equipos</strong> Banderas, colina, cosecha e infección.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-trae">
+      <div class="container trae">
+        <figure class="pantalla">
+          <img src="img/tienda.jpg" alt="Tienda con skins como Neón, Coral, Hielo y Lava" width="1280" height="720" loading="lazy">
+        </figure>
+        <div>
+          <h2 id="t-trae">Hecho para volver</h2>
+          <ul>
+            <li>Skins, sombreros y estelas</li>
+            <li>Hasta cuatro en la misma pantalla</li>
+            <li>En red, sin internet</li>
+            <li>Editor de niveles para compartir</li>
+            <li>Teclado, mando o pantalla táctil</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-instalar">
+      <div class="container">
+        <h2 id="t-instalar">Cómo instalarlo</h2>
+        <div class="instalar">
+          <div>
+            <h3>Android</h3>
+            <ol>
+              <li>Baja el archivo APK.</li>
+              <li>Ábrelo y deja que el celular instale apps de esa fuente.</li>
+              <li>Las versiones nuevas se instalan encima.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>Windows</h3>
+            <ol>
+              <li>Baja el instalador y ábrelo.</li>
+              <li>Si sale un aviso azul: Más información, luego Ejecutar de todas formas.</li>
+              <li>El juego te avisa cuando hay versión nueva.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>Retro Snake, hecho con Flutter.</span>
+      <a data-repo-link href="https://github.com">Todas las versiones</a>
+    </div>
+  </footer>
+
+  <script>
+    // Llena los botones con los archivos de la última versión publicada.
+    // Sin JavaScript o sin respuesta, llevan a la página de versiones.
+    (async () => {
+      const repo = document.querySelector('meta[name="repo"]').content;
+      if (!/^[\w.-]+\/[\w.-]+$/.test(repo)) return;
+      const base = `https://github.com/${repo}`;
+      document.querySelectorAll('[data-repo-link]').forEach((a) => { a.href = `${base}/releases`; });
+      document.querySelectorAll('[data-file]').forEach((a) => { a.href = `${base}/releases/latest`; });
+      try {
+        const res = await fetch(`https://api.github.com/repos/${repo}/releases/latest`);
+        if (!res.ok) return;
+        const r = await res.json();
+        const pick = (test) => (r.assets || []).find((a) => test(a.name.toLowerCase()));
+        const files = {
+          apk: pick((n) => n.endsWith('.apk')),
+          exe: pick((n) => n.endsWith('.exe') && n.includes('instalador')),
+        };
+        for (const [kind, asset] of Object.entries(files)) {
+          const link = document.querySelector(`[data-file="${kind}"]`);
+          if (asset && link) link.href = asset.browser_download_url;
+        }
+        const v = (r.tag_name || '').replace(/^v/i, '');
+        if (v) document.querySelector('[data-version]').textContent = `Versión ${v}`;
+      } catch (_) {
+        // Sin internet: se quedan los enlaces a la página de versiones.
+      }
+    })();
+  </script>
+</body>
+</html>
