@@ -126,6 +126,17 @@ section > .container > p { margin-top: var(--space-md); font-size: var(--text-le
 .instalar h3 { font-size: var(--text-title); color: var(--color-gold); }
 .instalar ol { margin: var(--space-md) 0 0; padding-left: 1.2em; display: grid; gap: var(--space-sm); color: var(--color-ink-2); }
 
+/* --- Lo nuevo ---------------------------------------------------------------- */
+.nuevo {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
+}
+.nuevo div { padding: var(--space-lg); border-radius: var(--radius-card); background: var(--color-paper-2); border: 1px solid var(--color-rule); }
+.nuevo h3 { font-size: var(--text-title); color: var(--color-accent); }
+.nuevo p { margin-top: var(--space-xs); color: var(--color-ink-2); }
+
 /* --- Pie -------------------------------------------------------------------- */
 footer { padding-block: var(--space-2xl); border-top: 1px solid var(--color-rule); color: var(--color-muted); }
 footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-md); }
@@ -133,7 +144,7 @@ footer a { color: var(--color-accent); }
 
 @media (max-width: 60rem) {
   .hero, .trae, .instalar { grid-template-columns: minmax(0, 1fr); }
-  .galeria { grid-template-columns: minmax(0, 1fr); }
+  .galeria, .nuevo { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 40rem) {
   .nav ul { gap: var(--space-md); }
